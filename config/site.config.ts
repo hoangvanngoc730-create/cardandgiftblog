@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'card-ideas',
       description: 'Card & Wrap Ideas articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Budget Gift Ideas',
+      slug: 'budget-gifts',
+      description: 'Budget Gift Ideas articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'DIY & Handmade Gifts',
+      slug: 'diy-gifts',
+      description: 'DIY & Handmade Gifts articles and buying advice',
+    },
   ],
 };
 

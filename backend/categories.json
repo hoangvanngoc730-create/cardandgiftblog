@@ -32,5 +32,27 @@
       "diy card making",
       "what to write in a card"
     ]
+  },
+  {
+    "slug": "budget-gifts",
+    "name": "Budget Gift Ideas",
+    "keywords": [
+      "gifts under 15",
+      "budget gift ideas",
+      "cheap gifts that look expensive",
+      "inexpensive gift guide",
+      "diy gift on budget"
+    ]
+  },
+  {
+    "slug": "diy-gifts",
+    "name": "DIY & Handmade Gifts",
+    "keywords": [
+      "handmade gift ideas",
+      "diy gift tutorial",
+      "easy diy gifts",
+      "personalized gift ideas",
+      "craft gift guide"
+    ]
   }
 ]
