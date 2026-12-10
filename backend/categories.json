@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "top-gifts",
+    "name": "Top Gift Picks",
+    "keywords": [
+      "best top gift picks",
+      "top gift picks review",
+      "top gift picks buying guide",
+      "top rated top gift picks",
+      "how to choose top gift picks"
+    ]
+  },
+  {
+    "slug": "gift-guides",
+    "name": "Gift Guides by Occasion",
+    "keywords": [
+      "best gift guides by occasion",
+      "gift guides by occasion review",
+      "gift guides by occasion buying guide",
+      "top rated gift guides by occasion",
+      "how to choose gift guides by occasion"
+    ]
+  },
+  {
+    "slug": "card-ideas",
+    "name": "Card & Wrap Ideas",
+    "keywords": [
+      "best card & wrap ideas",
+      "card & wrap ideas review",
+      "card & wrap ideas buying guide",
+      "top rated card & wrap ideas",
+      "how to choose card & wrap ideas"
+    ]
+  }
+]
