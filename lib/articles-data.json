@@ -1,36 +1,38 @@
 [
   {
-    "slug": "example-review-premium-product-x",
-    "title": "Example Review: Premium Product X Hands-On Test",
-    "date": "2026-01-15",
-    "category": "reviews",
+    "slug": "gifts-by-personality",
+    "title": "Gifts by Personality: Match the Present to the Person",
+    "date": "2026-12-08",
+    "category": "top-gifts",
     "tags": [
-      "review",
-      "example",
-      "template"
+      "gifts",
+      "personality",
+      "guide",
+      "ideas"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A complete example review article demonstrating the template's frontmatter fields, rating badge, price display and pinned carousel placement.",
-    "content": "# Example Review: Premium Product X Hands-On Test\n\nThis is a **pinned example article**. Articles with `pinned: true` appear in the homepage hero carousel first. Copy this file, change the frontmatter values, and you have a new published article.\n\n## Why Trust Our Reviews\n\nOur testing process covers four dimensions:\n\n- **Performance** — lab-tested under standardized conditions\n- **Build quality** — 30-day continuous use assessment\n- **Value** — compared against 5 competitors in the same price bracket\n- **Support** — warranty and after-sales responsiveness\n\n> Tip: blockquotes, tables, and lists are all styled by the built-in typography system.\n\n## Spec Comparison\n\n| Parameter | Product X | Competitor A | Competitor B |\n|-----------|-----------|--------------|--------------|\n| Weight | 1.2 kg | 1.4 kg | 0.9 kg |\n| Battery life | 12 h | 10 h | 8 h |\n| Warranty | 2 years | 1 year | 2 years |\n| Price | $299 | $349 | $259 |\n\n## Who Should Buy It\n\n**Recommended for:** enthusiasts who need top-tier performance and don't mind paying a premium.\n\n**Skip it if:** you only use it occasionally — Competitor B offers 80% of the performance at a lower price.\n\n## Verdict\n\nProduct X earns its price with excellent performance and a two-year warranty. [Check current price here](https://example.com/affiliate-link) — this is where your affiliate link goes.\n\n*Rating: 4.7/5 — update the `rating` field in frontmatter to change the star badge.*",
-    "rating": 4.7,
-    "price": "$299",
+    "author": "Card & Gift Editors",
+    "featuredImage": "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxnaWZ0JTIwd3JhcHBpbmclMjBwcmVzZW50c3xlbnwwfDB8fHwxNzk2OTE3MzQxfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "Stop guessing at gift guides built for demographics. This framework matches presents to personality types — the baker, the adventurer, the homebody, the reader and the gamer.",
+    "content": "# Gifts by Personality: Match the Present to the Person\n\nThe best gift advice is simple: buy for the person, not the demographic. A \"gift for her\" list has never once solved anyone's problem. What works is matching the present to how someone actually spends their evenings.\n\n## The Baker\n\nThey already own the silicone mats and three kinds of flour. What they never buy themselves: **a digital scale with 1g precision, a proper dough scraper set, or a specialty vanilla**. Quality over gadget count — one great tool beats a hamper of gimmicks.\n\n## The Adventurer\n\nConsumables and upgrades: a **premium merino base layer, a compact power bank rated for real cold, or a national-park annual pass**. Avoid duplicate gear in categories they've already researched to death (they own the headtorch; they have opinions about it).\n\n## The Homebody\n\nThis is the easiest category and the most under-bought: **a genuinely good reading cushion, luxury hot chocolate, a weighted blanket throw, or a bedside lamp with warm dimming**. Comfort upgrades feel indulgent precisely because people never buy them for themselves.\n\n## The Reader\n\nNever buy books blind — editions and series order are personal. Instead: **a bookmark they'd keep, a reading light that clips anywhere, bookshop gift cards, or a first-edition of a book they already love**.\n\n## The Gamer\n\nAsk what platform first, then think comfort and storage: **a quality headset stand, a controller charging dock, or a gift card for their store**. Avoid gaming-branded tat — gamers curate hard.\n\n## The Universal Move\n\nWhen in doubt, upgrade something they use daily. A better version of an everyday object — mug, wallet, kitchen knife, socks — is remembered long after novelty gifts are gone.\n\n**Gift price honesty:** the £15–40 band is where thoughtfulness is visible. Above that you're paying for brand; below it, you're paying for packaging. Spend in the band, spend on the personality.\n\n---\n\n*Cover photo: Photo by Jess Bailey on Unsplash*",
+    "rating": 4.8,
+    "price": "from £15",
     "pinned": true
   },
   {
-    "slug": "example-buying-guide-first-product",
-    "title": "Example Buying Guide: How to Choose Your First Product",
-    "date": "2026-01-16",
-    "category": "guides",
+    "slug": "how-to-write-a-card-message",
+    "title": "How to Write a Card Message People Actually Keep",
+    "date": "2026-12-09",
+    "category": "card-ideas",
     "tags": [
-      "buying-guide",
-      "beginner",
-      "example"
+      "cards",
+      "writing",
+      "occasions",
+      "ideas"
     ],
-    "author": "Editorial Team",
-    "featuredImage": "",
-    "excerpt": "A walkthrough of a standard buying guide structure: needs analysis, budget tiers, feature checklist, and final recommendations.",
-    "content": "# Example Buying Guide: How to Choose Your First Product\n\nBuying guides target readers early in the purchase funnel. A proven structure:\n\n## 1. Define Your Needs\n\nAnswer three questions before comparing anything:\n\n1. **What problem are you solving?** Write it down in one sentence.\n2. **How often will you use it?** Daily use justifies a higher budget.\n3. **What's your hard budget cap?** Include accessories and consumables.\n\n## 2. Know the Three Price Tiers\n\n- **Budget ($50–100):** reliable basics, fewer convenience features\n- **Mid-range ($100–300):** best value for most buyers\n- **Premium ($300+):** marginal gains, better build and support\n\n## 3. The Feature Checklist\n\nRate each candidate on the features that actually matter to you:\n\n| Feature | Must-have? | Product X | Product Y |\n|---------|-----------|-----------|-----------|\n| Fast charging | Yes | ✅ | ✅ |\n| App control | Nice to have | ✅ | ❌ |\n| Offline mode | Yes | ❌ | ✅ |\n\n## 4. Final Recommendation\n\nGive one clear pick per budget tier, then link to your full reviews:\n\n- Best overall: [Product X review](/article/example-review-premium-product-x)\n- Best budget: your pick here\n- Best premium: your pick here\n\n---\n\nDuplicate this file as a starting point for every new guide.",
+    "author": "Card & Gift Editors",
+    "featuredImage": "https://images.unsplash.com/photo-1513885535751-8b9238bd345a?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxnaWZ0JTIwd3JhcHBpbmclMjBwcmVzZW50c3xlbnwwfDB8fHwxNzk2OTE3MzQxfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop",
+    "excerpt": "The formula for card messages that don't get skimmed: a specific memory, one true sentence, and the closing that lands. With examples for the tricky occasions.",
+    "content": "# How to Write a Card Message People Actually Keep\n\nMost card messages are filler between the greeting and the signature. The ones people keep share a structure — and it's learnable in five minutes.\n\n## The Three-Sentence Formula\n\n1. **A specific memory or observation** — something only you could have written\n2. **One true sentence about the person now** — what you see in them at this moment\n3. **A forward-looking close** — the wish, framed around their actual life\n\n> *\"I still think about that disastrous camping trip where you turned rain and one pot into the best meal of the year. You've always been the person who makes things work. Here's to the new house doing exactly what you've earned with it.\"*\n\nNothing in that message is generic. Every sentence fails if you swap the recipient.\n\n## Why \"Congratulations!\" Falls Flat\n\nGeneric phrases are emotional placeholders — they signal the occasion while saying nothing. The fix isn't fancy vocabulary; it's specificity. \"Proud of you\" beats \"Congratulations\" only when it's followed by *what for*.\n\n## The Tricky Occasions\n\n**Sympathy:** simplest is safest. Name the person, name one thing you'll remember, offer something concrete (\"I'm bringing dinner Thursday\"). Avoid silver linings — they comfort the writer, not the reader.\n\n**Weddings:** write about the couple, not marriage in general. The moment you knew they were right together is worth more than any blessing.\n\n**Thank-yous:** state the specific act, then its specific effect. \"You drove three hours each way\" + \"it meant our mum had both her kids at the table.\"\n\n**Hard anniversaries or milestones:** acknowledge before you celebrate. \"This year asked a lot of you\" honours more than cheerleading.\n\n## The Last Line\n\nEndings are what get re-read. Skip \"Love, [name]\" autopilot when the relationship allows one more true sentence: *\"Always on your team.\" \"Say the word and I'm there.\" \"Proud is an understatement.\"*\n\nThe card is the only part of a gift that's unmistakably yours. Two specific sentences beat a paragraph of warmth every time.\n\n---\n\n*Cover photo: Photo by freestocks on Unsplash*",
     "pinned": false
   }
 ]
