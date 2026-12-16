@@ -6,7 +6,7 @@ category: "card-ideas"
 author: "Card & Gift Editors"
 date: "2026-12-09"
 tags: ["cards", "writing", "occasions", "ideas"]
-featuredImage: "https://images.unsplash.com/photo-1513885535751-8b9238bd345a?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxnaWZ0JTIwd3JhcHBpbmclMjBwcmVzZW50c3xlbnwwfDB8fHwxNzk2OTE3MzQxfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/card-ideas/seed_e5dc9d708c.jpg"
 ---
 
 # How to Write a Card Message People Actually Keep

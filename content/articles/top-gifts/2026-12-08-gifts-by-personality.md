@@ -8,7 +8,7 @@ date: "2026-12-08"
 tags: ["gifts", "personality", "guide", "ideas"]
 rating: 4.8
 price: "from £15"
-featuredImage: "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxnaWZ0JTIwd3JhcHBpbmclMjBwcmVzZW50c3xlbnwwfDB8fHwxNzk2OTE3MzQxfDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/top-gifts/seed_c39de7b857.jpg"
 pinned: true
 ---
 

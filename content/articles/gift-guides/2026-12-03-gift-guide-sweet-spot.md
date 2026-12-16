@@ -6,7 +6,7 @@ category: "gift-guides"
 author: "Card & Gift Editors"
 date: "2026-12-03"
 tags: ["gifts", "budget", "occasions", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxiaXJ0aGRheSUyMGdpZnR8ZW58MHwwfHx8MTc5NjkxODg2NHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/gift-guides/seed_b01e468fa5.jpg"
 ---
 
 # Gift Guide: The £15-25 Sweet Spot for Every Occasion

@@ -7,7 +7,7 @@ author: "Card & Gift Editors"
 date: "2026-12-04"
 tags: ["gifts", "last minute", "ideas"]
 rating: 4.0
-featuredImage: "https://images.unsplash.com/photo-1513201099705-a9746e1e201f?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxiaXJ0aGRheSUyMGdpZnR8ZW58MHwwfHx8MTc5NjkxODg2NHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/top-gifts/seed_382ea13ec6.jpg"
 ---
 
 # Last-Minute Gifts That Don't Look Last-Minute

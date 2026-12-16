@@ -6,7 +6,7 @@ category: "diy-gifts"
 author: "Card & Gift Editors"
 date: "2026-12-02"
 tags: ["handmade", "diy", "gifts", "craft"]
-featuredImage: "https://images.unsplash.com/photo-1549116917-bccf55924737?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxoYW5kbWFkZSUyMGNyYWZ0JTIwZ2lmdHxlbnwwfDB8fHwxNzk2OTIxODk1fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/diy-gifts/seed_8c322946b4.jpg"
 ---
 
 # Handmade Gifts That Don't Look Homemade

@@ -8,7 +8,7 @@ date: "2026-12-01"
 tags: ["gifts", "budget", "ideas"]
 rating: 4.1
 price: "£4-15"
-featuredImage: "https://images.unsplash.com/photo-1544377208-215a63786183?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxoYW5kbWFkZSUyMGNyYWZ0JTIwZ2lmdHxlbnwwfDB8fHwxNzk2OTIxODk1fDA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/budget-gifts/seed_907c377851.jpg"
 ---
 
 # 20 Gift Ideas Under £15 That Don't Look Cheap

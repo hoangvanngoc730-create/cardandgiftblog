@@ -6,7 +6,7 @@ category: "gift-guides"
 author: "Card & Gift Editors"
 date: "2026-12-05"
 tags: ["weddings", "gifts", "etiquette", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1764385827344-079d60aa9b8d?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwzfHxiaXJ0aGRheSUyMGdpZnR8ZW58MHwwfHx8MTc5NjkxODg2NHww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/gift-guides/seed_2b16905719.jpg"
 ---
 
 # Wedding Gift Etiquette: How Much to Spend (Actually)
