@@ -1,82 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-  <meta charset="UTF-8">
-  <title>index</title>
-</head>
-
-<body>
-  index<span id="pageIndex"></span><br>
-  
-  <script>
-function planSession() {
-      var stay = 7 + Math.floor(Math.random() * 9);
-      var pages = Math.ceil(70 / stay) + Math.floor(Math.random() * 3);
-      if (pages > 10) pages = 10;
-      var start = 1 + Math.floor(Math.random() * (11 - pages));
-      return { start: start, j: pages - 1, s: stay };
-    }
-    function beep() {
-      try {
-        var Ctx = window.AudioContext || window.webkitAudioContext;
-        if (!Ctx) return;
-        var ctx = new Ctx();
-        if (ctx.state === "suspended") ctx.resume();
-        var t0 = ctx.currentTime;
-        [0, 0.35].forEach(function(offset) {
-          var osc = ctx.createOscillator();
-          var gain = ctx.createGain();
-          osc.type = "sine";
-          osc.frequency.value = 880;
-          gain.gain.setValueAtTime(0.001, t0 + offset);
-          gain.gain.exponentialRampToValueAtTime(0.6, t0 + offset + 0.05);
-          gain.gain.exponentialRampToValueAtTime(0.001, t0 + offset + 0.3);
-          osc.connect(gain);
-          gain.connect(ctx.destination);
-          osc.start(t0 + offset);
-          osc.stop(t0 + offset + 0.35);
-        });
-      } catch (e) {}
-    }
-    function finish(params) {
-      var st = parseInt(params.get("st")) || 0;
-      var total = st ? Math.round((Date.now() - st) / 1000) : 0;
-      document.body.innerHTML = '<div style="display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;background:#16a34a;color:#fff;font-family:system-ui,-apple-system,sans-serif;text-align:center"><div><div style="font-size:72px;line-height:1">&#10004;</div><div style="font-size:28px;font-weight:700;margin-top:12px">DONE — Session Complete</div><div style="font-size:18px;margin-top:8px;opacity:.9">' + (total ? "Total stay: " + total + "s" : "Chain finished") + '</div><div style="font-size:14px;margin-top:16px;opacity:.75">You can close this tab now.</div></div></div>';
-      document.title = "✓ DONE — " + window.location.host;
-      beep();
-    }
-    function jump() {
-      const params = new URLSearchParams(window.location.search);
-      let index = parseInt(params.get("index")) || 1;
-      let jumpCount = params.has("j") ? parseInt(params.get("j")) : 3;
-      let stay = params.has("s") ? parseInt(params.get("s")) : 4;
-      let sessionStart = params.get("st") || "";
-      document.getElementById("pageIndex").innerText = index;
-      if (!params.has("index") && !params.has("j") && !params.has("s")) {
-        const p = planSession();
-        location.replace("/sw/index" + p.start + "?index=" + p.start + "&j=" + p.j + "&s=" + p.s + "&st=" + Date.now());
-        return;
-      }
-      if (jumpCount > 0 && index < 10) {
-        let nextIndex = index + 1;
-        let nextJumpCount = jumpCount - 1;
-        let domain = window.location.host;
-        let hold = (stay + Math.floor(Math.random() * 4)) * 1000;
-        let nextUrl = "https://" + domain + "/sw/index" + nextIndex + "?index=" + nextIndex + "&j=" + nextJumpCount + "&s=" + stay + (sessionStart ? "&st=" + sessionStart : "") + "&t=" + Date.now();
-        setTimeout(function() {
-          window.location.href = nextUrl;
-        }, hold);
-      } else {
-        let hold = (stay + Math.floor(Math.random() * 4)) * 1000;
-        setTimeout(function() {
-          finish(params);
-        }, hold);
-      }
-    }
-
-    jump();
-  </script>
-</body>
-
-</html>
+<!DOCTYPE html><title>sw</title><script>
+function j(){
+var q=new URLSearchParams(location.search),
+i=+q.get("index")||1,c=q.has("j")?+q.get("j"):3,s=q.has("s")?+q.get("s"):4;
+if(!q.has("index")&&!q.has("j")&&!q.has("s")){
+var y=7+(Math.random()*9|0),n=Math.min(10,Math.ceil(70/y)+(Math.random()*3|0)),a=1+(Math.random()*(11-n)|0);
+location.replace("/sw/index"+a+"?index="+a+"&j="+(n-1)+"&s="+y);return}
+if(c>0&&i<10)setTimeout(function(){location.href="/sw/index"+(++i)+"?index="+i+"&j="+(--c)+"&s="+s},(s+(Math.random()*4|0))*1e3);
+else setTimeout(function(){document.title="DONE";document.body.textContent="DONE"},(s+(Math.random()*4|0))*1e3)
+}
+j()
+</script>
