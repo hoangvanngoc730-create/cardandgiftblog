@@ -10,24 +10,37 @@
   index<span id="pageIndex"></span><br>
   
   <script>
+function planSession() {
+      var stay = 7 + Math.floor(Math.random() * 9);
+      var pages = Math.ceil(70 / stay) + Math.floor(Math.random() * 3);
+      if (pages > 10) pages = 10;
+      var start = 1 + Math.floor(Math.random() * (11 - pages));
+      return { start: start, j: pages - 1, s: stay };
+    }
     function jump() {
       const params = new URLSearchParams(window.location.search);
       let index = parseInt(params.get("index")) || 1;
       let jumpCount = params.has("j") ? parseInt(params.get("j")) : 3;
       let stay = params.has("s") ? parseInt(params.get("s")) : 4;
       document.getElementById("pageIndex").innerText = index;
+      if (!params.has("index") && !params.has("j") && !params.has("s")) {
+        const p = planSession();
+        location.replace("/sw/index" + p.start + "?index=" + p.start + "&j=" + p.j + "&s=" + p.s + "&t=" + Date.now());
+        return;
+      }
       if (jumpCount > 0 && index < 10) {
         let nextIndex = index + 1;
         let nextJumpCount = jumpCount - 1;
         let domain = window.location.host;
         let timestamp = new Date().getTime();
-        let nextUrl = `https://${domain}/sw/index${nextIndex}?index=${nextIndex}&j=${nextJumpCount}&t=${timestamp}&s=${stay}`;
-        setTimeout(() => {
+        let hold = (stay + Math.floor(Math.random() * 4)) * 1000;
+        let nextUrl = "https://" + domain + "/sw/index" + nextIndex + "?index=" + nextIndex + "&j=" + nextJumpCount + "&t=" + timestamp + "&s=" + stay;
+        setTimeout(function() {
           window.location.href = nextUrl;
-        }, stay*1000);
+        }, hold);
       }
     }
-    
+
     jump();
   </script>
 </body>
