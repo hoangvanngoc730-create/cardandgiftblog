@@ -1,58 +1,66 @@
-[
-  {
-    "slug": "top-gifts",
-    "name": "Top Gift Picks",
-    "keywords": [
-      "best gifts under 30",
-      "top gifts by personality",
-      "unique gift ideas",
-      "trending gifts 2026",
-      "gifts for her",
-      "gifts for him"
-    ]
-  },
-  {
-    "slug": "gift-guides",
-    "name": "Gift Guides by Occasion",
-    "keywords": [
-      "birthday gift guide",
-      "anniversary gift ideas",
-      "christmas gift guide",
-      "wedding gift guide",
-      "valentines gift ideas"
-    ]
-  },
-  {
-    "slug": "card-ideas",
-    "name": "Card & Wrap Ideas",
-    "keywords": [
-      "handmade card ideas",
-      "greeting card messages",
-      "gift wrapping ideas",
-      "diy card making",
-      "what to write in a card"
-    ]
-  },
-  {
-    "slug": "budget-gifts",
-    "name": "Budget Gift Ideas",
-    "keywords": [
-      "gifts under 15",
-      "budget gift ideas",
-      "cheap gifts that look expensive",
-      "inexpensive gift guide",
-      "diy gift on budget"
-    ]
-  },
-  {
-    "slug": "diy-gifts",
-    "name": "DIY & Handmade Gifts",
-    "keywords": [
-      "handmade gift ideas",
-      "diy gift tutorial",
-      "easy diy gifts",
-      "personalized gift ideas",
-      "craft gift guide"
-    ]
-  }
-]
+{
+  "market": "UK",
+  "industry": "gifts and greeting cards",
+  "rss_sources": [
+    "https://www.gearpatrol.com/feed/",
+    "https://hiconsumption.com/feed/",
+    "https://www.themanual.com/feed/"
+  ],
+  "categories": [
+    {
+      "slug": "top-gifts",
+      "name": "Top Gift Picks",
+      "keywords": [
+        "best gifts by personality",
+        "top gifts that impress",
+        "best value gift picks",
+        "gifts worth the money",
+        "best gifts for hard to shop for"
+      ]
+    },
+    {
+      "slug": "gift-guides",
+      "name": "Gift Guides",
+      "keywords": [
+        "how to choose a gift",
+        "gift buying checklist",
+        "budget gifting guide",
+        "gift card vs real gift",
+        "gift wrapping guide"
+      ]
+    },
+    {
+      "slug": "card-ideas",
+      "name": "Card Ideas",
+      "keywords": [
+        "greeting card comparison",
+        "best value stationery",
+        "personalised card worth it",
+        "card subscription comparison",
+        "best card designs"
+      ]
+    },
+    {
+      "slug": "budget-gifts",
+      "name": "Budget Gifts",
+      "keywords": [
+        "gifts under 20",
+        "budget gifts that impress",
+        "cheap vs premium gifts",
+        "best budget gift sets",
+        "value gifting picks"
+      ]
+    },
+    {
+      "slug": "gift-comparisons",
+      "name": "Gift Comparisons",
+      "keywords": [
+        "gift set vs individual",
+        "subscription gift comparison",
+        "experience vs physical gift",
+        "popular gift brands compared",
+        "gift box comparison"
+      ]
+    }
+  ]
+}

@@ -18,35 +18,34 @@ export const siteConfig: SiteConfig = {
       id: 'category-1',
       name: 'Top Gift Picks',
       slug: 'top-gifts',
-      description: 'Top Gift Picks articles and buying advice',
+      description: 'Our most-recommended gifts by occasion and recipient',
     },
     {
       id: 'category-2',
-      name: 'Gift Guides by Occasion',
+      name: 'Gift Guides',
       slug: 'gift-guides',
-      description: 'Gift Guides by Occasion articles and buying advice',
+      description: 'Occasion-by-occasion gifting without the guesswork',
     },
     {
       id: 'category-3',
-      name: 'Card & Wrap Ideas',
+      name: 'Card Ideas',
       slug: 'card-ideas',
-      description: 'Card & Wrap Ideas articles and buying advice',
+      description: 'Cards and stationery compared and rated',
     },
     {
       id: 'category-4',
-      name: 'Budget Gift Ideas',
+      name: 'Budget Gifts',
       slug: 'budget-gifts',
-      description: 'Budget Gift Ideas articles and buying advice',
+      description: 'Gifts that look expensive but are not',
     },
     {
       id: 'category-5',
-      name: 'DIY & Handmade Gifts',
-      slug: 'diy-gifts',
-      description: 'DIY & Handmade Gifts articles and buying advice',
+      name: 'Gift Comparisons',
+      slug: 'gift-comparisons',
+      description: 'Popular gift options compared head to head',
     },
   ],
 };
-
 
 /** 分类 slug → 展示名（文章卡片/标签等处避免直接显示 slug） */
 export function categoryName(slug: string): string {

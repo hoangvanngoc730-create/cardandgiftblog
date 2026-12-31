@@ -23,8 +23,8 @@ export const homepageConfig = {
   },
 
   categoryMapping: {
-    destinations: ["top-gifts","gift-comparison"],
-    guides: ["gift-guide","occasion","card-ideas"],
+    destinations: ["top-gift","budget-gift","gift-comparison","card"],
+    guides: ["guide"],
   },
 
   autoDetection: {
@@ -34,27 +34,27 @@ export const homepageConfig = {
   },
 
   copy: {
-    heroSubtitle: 'Gift Ideas & Card Inspiration',
-    heroFallbackDescription: 'Personality-matched gift guides and card ideas for every occasion.',
-    heroCtaText: 'Find The Gift',
+    heroSubtitle: 'Trusted Reviews & Honest Verdicts',
+    heroFallbackDescription: 'Independent reviews and comparisons from Card & Gift Blog.',
+    heroCtaText: 'Read The Review',
 
-    featuredEyebrow: 'Seasonal',
-    featuredTitle: 'This Season’s Picks',
+    featuredEyebrow: "What's Hot",
+    featuredTitle: 'Featured Reviews',
 
-    destinationsEyebrow: 'Curated',
-    destinationsTitle: 'Top Gift Round-Ups',
-    destinationsSubtitle: 'Gift lists for every budget and personality',
+    destinationsEyebrow: 'Head-to-Head',
+    destinationsTitle: 'Comparisons & Verdicts',
+    destinationsSubtitle: 'Gift Guides tested side by side, priced honestly',
 
-    guidesEyebrow: 'Occasions',
-    guidesTitle: 'Gift Guides by Occasion',
+    guidesEyebrow: 'Decide',
+    guidesTitle: 'Buying Guides',
 
     latestEyebrow: 'Fresh',
-    latestTitle: 'Latest Gift Ideas',
+    latestTitle: 'Latest Reviews & Comparisons',
 
-    emptyStateTitle: 'Wrapping Something Up',
-    emptyStateDescription: 'Fresh gift guides are in the wrapping room right now.',
+    emptyStateTitle: 'Reviews In Progress',
+    emptyStateDescription: 'Our review bench is working on the next batch of comparisons.',
 
-    newsletterTitle: 'Never Give a Boring Gift',
-    newsletterDescription: 'New gift ideas and card inspiration, weekly',
+    newsletterTitle: 'Don\'t Buy The Wrong One',
+    newsletterDescription: 'Weekly verdicts, price checks and new comparisons',
   },
 };
