@@ -1,5 +1,5 @@
 ---
-title: "Wedding Gift Etiquette: How Much to Spend (Actually)"
+title: "Wedding Gift Etiquette: How Much to Spend (Actually"
 slug: "wedding-gift-etiquette-how-much"
 excerpt: "The unspoken wedding gift maths: what the invitation tells you, what your region expects, and why the registry is the polite option — not the lazy one."
 category: "gift-guides"
